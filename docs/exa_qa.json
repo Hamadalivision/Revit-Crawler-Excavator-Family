@@ -1,0 +1,1256 @@
+{
+ "types": [
+  {
+   "type": "ANSORI 22t - 700 mm shoes",
+   "track_l_ymax": 1.545,
+   "Overall_Width": 3.09,
+   "Track_Shoe_Width": 0.7,
+   "ok": true
+  },
+  {
+   "type": "ANSORI 22t - 800 mm shoes",
+   "track_l_ymax": 1.595,
+   "Overall_Width": 3.19,
+   "Track_Shoe_Width": 0.8000000000000002,
+   "ok": true
+  },
+  {
+   "type": "ANSORI 22t - 600 mm shoes",
+   "track_l_ymax": 1.495,
+   "Overall_Width": 2.99,
+   "Track_Shoe_Width": 0.6,
+   "ok": true
+  }
+ ],
+ "materials": {
+  "EXA_Track_Steel": 770,
+  "EXA_Counterweight_Charcoal": 1,
+  "EXA_Pin_Steel": 121,
+  "EXA_Hose_Rubber": 19,
+  "EXA_Antislip": 6,
+  "EXA_Cylinder_Steel": 28,
+  "EXA_Glass_Tinted": 7,
+  "EXA_Mirror": 2,
+  "EXA_CarBody_Charcoal": 5,
+  "EXA_Rubber_Seal": 4,
+  "EXA_Light_Amber": 3,
+  "EXA_Ansori_Yellow": 43,
+  "EXA_Chrome": 4,
+  "EXA_Brand_Charcoal": 2,
+  "EXA_Wear_Steel": 9,
+  "EXA_Charcoal": 82,
+  "EXA_Counterweight_Yellow": 1,
+  "EXA_Light_Lens": 4,
+  "EXA_Bucket_Steel": 12,
+  "EXA_Grille": 20,
+  "EXA_Handrail_Steel": 15,
+  "EXA_Seat_Fabric": 3
+ },
+ "nested": {
+  "host_families": [
+   "",
+   "EXA_Track_Left",
+   "EXA_Track_Right",
+   "EXA_UpperStructure",
+   "Level Head - Upgrade",
+   "Section Head - Min",
+   "Section Tail - Upgrade"
+  ]
+ },
+ "flex": [
+  {
+   "param": "Track_Length",
+   "check": "track_l xmax",
+   "value": 4.8,
+   "measured": 2.3986,
+   "ok": true,
+   "expected": 2.4,
+   "revit": []
+  },
+  {
+   "param": "Track_Gauge",
+   "check": "track_l ymax",
+   "value": 2.5,
+   "measured": 1.55,
+   "ok": true,
+   "expected": 1.55,
+   "revit": []
+  },
+  {
+   "param": "Track_Gauge",
+   "check": "track_r ymin",
+   "value": 2.5,
+   "measured": -1.55,
+   "ok": true,
+   "expected": -1.55,
+   "revit": []
+  },
+  {
+   "param": "Track_Shoe_Width",
+   "check": "track_l ymax",
+   "value": 0.7,
+   "measured": 1.545,
+   "ok": true,
+   "expected": 1.545,
+   "revit": []
+  },
+  {
+   "param": "Track_Shoe_Count",
+   "check": "track_l dsolids",
+   "value": 46,
+   "measured": -21.0,
+   "ok": true,
+   "expected": -21.0,
+   "revit": []
+  },
+  {
+   "param": "Track_Shoe_Count",
+   "check": "track_r dsolids",
+   "value": 52,
+   "measured": 21.0,
+   "ok": true,
+   "expected": 21.0,
+   "revit": []
+  },
+  {
+   "param": "Track_Roller_Count",
+   "check": "track_l dsolids",
+   "value": 7,
+   "measured": -16.0,
+   "ok": true,
+   "expected": -16.0,
+   "revit": []
+  },
+  {
+   "param": "Track_Roller_Count",
+   "check": "track_r dsolids",
+   "value": 11,
+   "measured": 16.0,
+   "ok": true,
+   "expected": 16.0,
+   "revit": []
+  },
+  {
+   "param": "Ground_Clearance",
+   "check": "car_body zmin",
+   "value": 0.52,
+   "measured": 0.52,
+   "ok": true,
+   "expected": 0.52,
+   "revit": []
+  },
+  {
+   "param": "Upper_Chassis_Width",
+   "check": "mat:EXA_Counterweight_Charcoal ymax",
+   "value": 2.9,
+   "measured": 1.45,
+   "ok": true,
+   "expected": 1.45,
+   "revit": []
+  },
+  {
+   "param": "TailSwingRadius",
+   "check": "mat:EXA_Counterweight_Charcoal rmax",
+   "value": 3.0,
+   "measured": 3.0,
+   "ok": true,
+   "expected": 3.0,
+   "revit": []
+  },
+  {
+   "param": "TailSwingRadius",
+   "check": "mat:EXA_Counterweight_Charcoal rmax",
+   "value": 2.85,
+   "measured": 2.8547,
+   "ok": true,
+   "expected": 2.85,
+   "revit": []
+  },
+  {
+   "param": "Counterweight_Length",
+   "check": "mat:EXA_Counterweight_Charcoal xmax",
+   "value": 1.0,
+   "measured": -1.89,
+   "ok": true,
+   "expected": -1.89,
+   "revit": []
+  },
+  {
+   "param": "Upper_Chassis_Length",
+   "check": "mat:EXA_Light_Lens xmax",
+   "value": 4.7,
+   "measured": 1.866,
+   "ok": true,
+   "expected": 1.866,
+   "revit": []
+  },
+  {
+   "param": "Upper_Carriage_Rotation",
+   "check": "mat:EXA_Counterweight_Charcoal ymin",
+   "value": 90.0,
+   "measured": -2.8792,
+   "ok": true,
+   "expected": -2.8792,
+   "revit": []
+  },
+  {
+   "param": "Upper_Carriage_Rotation",
+   "check": "mat:EXA_Counterweight_Charcoal xmax",
+   "value": 180.0,
+   "measured": 2.8792,
+   "ok": true,
+   "expected": 2.8792,
+   "revit": []
+  },
+  {
+   "param": "Upper_Carriage_Rotation",
+   "check": "mat:EXA_Counterweight_Charcoal ymax",
+   "value": -45.0,
+   "measured": 2.7681,
+   "ok": true,
+   "expected": 2.7681,
+   "revit": []
+  },
+  {
+   "param": "Upper_Carriage_Rotation",
+   "check": "mat:EXA_Counterweight_Charcoal rmax",
+   "value": -45.0,
+   "measured": 2.89,
+   "ok": true,
+   "expected": 2.89,
+   "revit": []
+  },
+  {
+   "param": "Cabin_Width",
+   "check": "mat:EXA_Glass_Tinted ymin",
+   "value": 1.1,
+   "measured": 0.253,
+   "ok": true,
+   "expected": 0.253,
+   "revit": []
+  },
+  {
+   "param": "Cabin_Length",
+   "check": "mat:EXA_Glass_Tinted xmin",
+   "value": 1.9,
+   "measured": -0.43,
+   "ok": true,
+   "expected": -0.43,
+   "revit": []
+  },
+  {
+   "param": "Bucket_Width",
+   "check": "mat:EXA_Bucket_Steel ymax",
+   "value": 1.3,
+   "measured": 0.45,
+   "ok": true,
+   "expected": 0.45,
+   "revit": []
+  },
+  {
+   "param": "Boom_Section_Thickness",
+   "check": "mat:EXA_Brand_Charcoal ymax",
+   "value": 0.62,
+   "measured": 0.116,
+   "ok": true,
+   "expected": 0.116,
+   "revit": []
+  },
+  {
+   "param": "Boom_Section_Thickness",
+   "check": "mat:EXA_Brand_Charcoal ymin",
+   "value": 0.62,
+   "measured": -0.516,
+   "ok": true,
+   "expected": -0.516,
+   "revit": []
+  },
+  {
+   "param": "Hydraulic_Rod_Diameter",
+   "check": "mat:EXA_Chrome ymax",
+   "value": 0.1,
+   "measured": 0.27,
+   "ok": true,
+   "expected": 0.27,
+   "revit": []
+  }
+ ],
+ "states": [
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "default",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3687,
+    "Bucket_Tip_Radius": 3.7659,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 2.0048,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.331,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.015,
+   "clashes": [],
+   "state": "manual boom 50",
+   "measured_height": 6.956,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.1468,
+    "Bucket_Tip_Radius": 3.6426,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.9717,
+    "Bucket_Position": 2.6678,
+    "Boom_Position": 6.1011,
+    "Stick_Position": 3.2806,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.1909
+   },
+   "solids": 1161,
+   "effective_angles": [
+    50.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.129,
+   "clashes": [],
+   "state": "manual stick 60",
+   "measured_height": 5.826,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 10.9233,
+    "Bucket_Tip_Radius": 7.4318,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.4545,
+    "Overall_Height": 5.697,
+    "Bucket_Position": 2.7348,
+    "Boom_Position": 5.247,
+    "Stick_Position": 4.1531,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    60.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "manual bucket 10",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3687,
+    "Bucket_Tip_Radius": 5.002,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 0.8918,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.331,
+    "Bucket_Cylinder_Extension": 0.3771,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    10.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.003,
+   "clashes": [],
+   "state": "clamp boom 80 -> 58",
+   "measured_height": 7.385,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 7.8909,
+    "Bucket_Tip_Radius": 3.4848,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 7.3882,
+    "Bucket_Position": 3.0893,
+    "Boom_Position": 6.5669,
+    "Stick_Position": 3.879,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.2864
+   },
+   "solids": 1161,
+   "effective_angles": [
+    58.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.129,
+   "clashes": [],
+   "state": "clamp stick 20 -> 60",
+   "measured_height": 5.826,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 10.9233,
+    "Bucket_Tip_Radius": 7.4318,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.4545,
+    "Overall_Height": 5.697,
+    "Bucket_Position": 2.7348,
+    "Boom_Position": 5.247,
+    "Stick_Position": 4.1531,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    60.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.0,
+   "clashes": [],
+   "state": "envelope low: boom -40 -> -35, stick 145, bucket 88",
+   "measured_height": 3.21,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.4928,
+    "Bucket_Tip_Radius": 2.2322,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.3513,
+    "Overall_Height": 3.21,
+    "Bucket_Position": -0.0588,
+    "Boom_Position": -1.5079,
+    "Stick_Position": -1.5079,
+    "Bucket_Cylinder_Extension": 1.052,
+    "Boom_Cylinder_Extension": 0.0649
+   },
+   "solids": 1161,
+   "effective_angles": [
+    -35.0,
+    145.0,
+    88.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.268,
+   "clashes": [],
+   "state": "envelope high: boom 58, stick 60, bucket -20",
+   "measured_height": 7.285,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 10.7472,
+    "Bucket_Tip_Radius": 7.8572,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.4545,
+    "Overall_Height": 7.0169,
+    "Bucket_Position": 6.9131,
+    "Boom_Position": 6.5669,
+    "Stick_Position": 6.465,
+    "Bucket_Cylinder_Extension": 0.0541,
+    "Boom_Cylinder_Extension": 1.2864
+   },
+   "solids": 1161,
+   "effective_angles": [
+    58.0,
+    60.0,
+    -20.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "Boom_Length 6.2",
+   "measured_height": 6.447,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.7785,
+    "Bucket_Tip_Radius": 4.1757,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.6275,
+    "Overall_Height": 6.4888,
+    "Bucket_Position": 2.3249,
+    "Boom_Position": 5.5671,
+    "Stick_Position": 2.6511,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "Stick_Length 3.3",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3886,
+    "Bucket_Tip_Radius": 3.7858,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 1.6253,
+    "Boom_Position": 5.247,
+    "Stick_Position": 1.9515,
+    "Bucket_Cylinder_Extension": 1.3863,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "Bucket_Depth 1.6",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3687,
+    "Bucket_Tip_Radius": 3.6197,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 1.971,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.331,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "rotation 135",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3687,
+    "Bucket_Tip_Radius": 3.7659,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 2.0048,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.331,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    80.0,
+    135.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.022,
+   "clashes": [],
+   "state": "preset 1 Travel / transport",
+   "measured_height": 4.059,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 9.3265,
+    "Bucket_Tip_Radius": 2.9038,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.3513,
+    "Overall_Height": 4.081,
+    "Bucket_Position": 1.7082,
+    "Boom_Position": 3.2201,
+    "Stick_Position": 0.9832,
+    "Bucket_Cylinder_Extension": 1.0071,
+    "Boom_Cylinder_Extension": 0.7018
+   },
+   "solids": 1161,
+   "effective_angles": [
+    15.0,
+    145.0,
+    80.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.091,
+   "clashes": [],
+   "state": "preset 2 Boom raised",
+   "measured_height": 7.15,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 9.2262,
+    "Bucket_Tip_Radius": 5.9856,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.7101,
+    "Overall_Height": 7.0585,
+    "Bucket_Position": 3.5704,
+    "Boom_Position": 6.5669,
+    "Stick_Position": 5.0195,
+    "Bucket_Cylinder_Extension": 0.869,
+    "Boom_Cylinder_Extension": 1.2864
+   },
+   "solids": 1161,
+   "effective_angles": [
+    58.0,
+    90.0,
+    60.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.0,
+   "clashes": [],
+   "state": "preset 3 Boom lowered (deep digging)",
+   "measured_height": 3.21,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.4928,
+    "Bucket_Tip_Radius": 1.7374,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.8224,
+    "Overall_Height": 3.21,
+    "Bucket_Position": -3.1974,
+    "Boom_Position": -1.5079,
+    "Stick_Position": -3.5727,
+    "Bucket_Cylinder_Extension": 0.869,
+    "Boom_Cylinder_Extension": 0.0649
+   },
+   "solids": 1161,
+   "effective_angles": [
+    -35.0,
+    100.0,
+    60.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.049,
+   "clashes": [],
+   "state": "preset 4 Stick extended (max reach)",
+   "measured_height": 4.321,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 12.1251,
+    "Bucket_Tip_Radius": 9.2351,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.4545,
+    "Overall_Height": 4.2725,
+    "Bucket_Position": 0.8837,
+    "Boom_Position": 3.6927,
+    "Stick_Position": 1.8157,
+    "Bucket_Cylinder_Extension": 0.2641,
+    "Boom_Cylinder_Extension": 0.7759
+   },
+   "solids": 1161,
+   "effective_angles": [
+    20.0,
+    60.0,
+    0.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.037,
+   "clashes": [],
+   "state": "preset 5 Stick retracted",
+   "measured_height": 6.151,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3159,
+    "Bucket_Tip_Radius": 2.7593,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.3513,
+    "Overall_Height": 6.1882,
+    "Bucket_Position": 2.1284,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.4545,
+    "Bucket_Cylinder_Extension": 0.869,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    145.0,
+    60.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": -0.019,
+   "clashes": [],
+   "state": "preset 6 Bucket open (dump)",
+   "measured_height": 6.417,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 10.8353,
+    "Bucket_Tip_Radius": 7.9453,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.7101,
+    "Overall_Height": 6.3982,
+    "Bucket_Position": 3.0888,
+    "Boom_Position": 5.7664,
+    "Stick_Position": 3.7016,
+    "Bucket_Cylinder_Extension": 0.0541,
+    "Boom_Cylinder_Extension": 1.1273
+   },
+   "solids": 1161,
+   "effective_angles": [
+    45.0,
+    90.0,
+    -20.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.042,
+   "clashes": [],
+   "state": "preset 7 Bucket curled",
+   "measured_height": 6.127,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 8.3687,
+    "Bucket_Tip_Radius": 3.7342,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 1.1222,
+    "Overall_Height": 6.1687,
+    "Bucket_Position": 2.2046,
+    "Boom_Position": 5.247,
+    "Stick_Position": 2.331,
+    "Bucket_Cylinder_Extension": 1.052,
+    "Boom_Cylinder_Extension": 1.0338
+   },
+   "solids": 1161,
+   "effective_angles": [
+    38.0,
+    125.0,
+    88.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.008,
+   "clashes": [],
+   "state": "preset 8 Digging position",
+   "measured_height": 3.861,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 9.8408,
+    "Bucket_Tip_Radius": 5.9258,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.7101,
+    "Overall_Height": 3.8693,
+    "Bucket_Position": -1.3951,
+    "Boom_Position": 2.7363,
+    "Stick_Position": -0.1393,
+    "Bucket_Cylinder_Extension": 0.6941,
+    "Boom_Cylinder_Extension": 0.6275
+   },
+   "solids": 1161,
+   "effective_angles": [
+    10.0,
+    90.0,
+    40.0,
+    0.0
+   ],
+   "applied": true
+  },
+  {
+   "angles_ok": true,
+   "height_formula_error": 0.008,
+   "clashes": [],
+   "state": "preset 9 Upper rotated 90 deg, digging",
+   "measured_height": 3.861,
+   "reported_match_python_kinematics": true,
+   "revit": [],
+   "bodies": 4,
+   "reported": {
+    "Overall_Length": 9.8408,
+    "Bucket_Tip_Radius": 5.9258,
+    "Overall_Width": 2.99,
+    "Stick_Cylinder_Extension": 0.7101,
+    "Overall_Height": 3.8693,
+    "Bucket_Position": -1.3951,
+    "Boom_Position": 2.7363,
+    "Stick_Position": -0.1393,
+    "Bucket_Cylinder_Extension": 0.6941,
+    "Boom_Cylinder_Extension": 0.6275
+   },
+   "solids": 1161,
+   "effective_angles": [
+    10.0,
+    90.0,
+    40.0,
+    90.0
+   ],
+   "applied": true
+  }
+ ],
+ "clash": [
+  {
+   "expected_shoes": 49,
+   "state": "default",
+   "rollers": 9,
+   "total_shoes": 49,
+   "solids": 445,
+   "expected_rollers": 9,
+   "visible_instances": {
+    "EXA_SprocketEnd": 1,
+    "EXA_IdlerEnd": 1,
+    "EXA_TrackShoe": 37,
+    "EXA_TrackRoller": 9,
+    "EXA_CarrierRoller": 2
+   },
+   "bodies": 51,
+   "clashes": [],
+   "applied": true,
+   "revit": [],
+   "ok": true
+  },
+  {
+   "expected_shoes": 46,
+   "state": "46 shoes, 7 rollers",
+   "rollers": 7,
+   "total_shoes": 46,
+   "solids": 408,
+   "expected_rollers": 7,
+   "visible_instances": {
+    "EXA_SprocketEnd": 1,
+    "EXA_IdlerEnd": 1,
+    "EXA_TrackShoe": 34,
+    "EXA_TrackRoller": 7,
+    "EXA_CarrierRoller": 2
+   },
+   "bodies": 46,
+   "clashes": [],
+   "applied": true,
+   "revit": [],
+   "ok": true
+  },
+  {
+   "expected_shoes": 52,
+   "state": "52 shoes, 11 rollers",
+   "rollers": 11,
+   "total_shoes": 52,
+   "solids": 482,
+   "expected_rollers": 11,
+   "visible_instances": {
+    "EXA_SprocketEnd": 1,
+    "EXA_IdlerEnd": 1,
+    "EXA_TrackShoe": 40,
+    "EXA_TrackRoller": 11,
+    "EXA_CarrierRoller": 2
+   },
+   "bodies": 56,
+   "clashes": [],
+   "applied": true,
+   "revit": [],
+   "ok": true
+  },
+  {
+   "expected_shoes": 49,
+   "state": "Track_Length 4.8",
+   "rollers": 9,
+   "total_shoes": 49,
+   "solids": 445,
+   "expected_rollers": 9,
+   "visible_instances": {
+    "EXA_SprocketEnd": 1,
+    "EXA_IdlerEnd": 1,
+    "EXA_TrackShoe": 37,
+    "EXA_TrackRoller": 9,
+    "EXA_CarrierRoller": 2
+   },
+   "bodies": 51,
+   "clashes": [],
+   "applied": true,
+   "revit": [],
+   "ok": true
+  },
+  {
+   "expected_shoes": 49,
+   "state": "Track_Length 4.1",
+   "rollers": 9,
+   "total_shoes": 49,
+   "solids": 445,
+   "expected_rollers": 9,
+   "visible_instances": {
+    "EXA_SprocketEnd": 1,
+    "EXA_IdlerEnd": 1,
+    "EXA_TrackShoe": 37,
+    "EXA_TrackRoller": 9,
+    "EXA_CarrierRoller": 2
+   },
+   "bodies": 51,
+   "clashes": [],
+   "applied": true,
+   "revit": [],
+   "ok": true
+  }
+ ],
+ "joints": [
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "default",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "manual boom 50",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "manual stick 60",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "manual bucket 10",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "clamp boom 80 -> 58",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "clamp stick 20 -> 60",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "envelope low: boom -40 -> -35, stick 145, bucket 88",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "envelope high: boom 58, stick 60, bucket -20",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "Boom_Length 6.2",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "Stick_Length 3.3",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "Bucket_Depth 1.6",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 1 Travel / transport",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 2 Boom raised",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 3 Boom lowered (deep digging)",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 4 Stick extended (max reach)",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 5 Stick retracted",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 6 Bucket open (dump)",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 7 Bucket curled",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 8 Digging position",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  },
+  {
+   "max_origin_err_m": 0.0,
+   "joint_failures": [],
+   "max_dir_err_deg": 0.0,
+   "state": "preset 9 Upper rotated 90 deg, digging",
+   "clashes": [],
+   "revit": [],
+   "bodies": 11,
+   "solids": 264,
+   "applied": true
+  }
+ ],
+ "version_file": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_Hydraulic_Crawler_Excavator_v06.rfa",
+ "reopen": {
+  "solids_after_reopen": 9,
+  "parameter_count": 173,
+  "missing_parameters": [],
+  "types": [
+   "ANSORI 22t - 600 mm shoes",
+   "ANSORI 22t - 800 mm shoes",
+   "ANSORI 22t - 700 mm shoes"
+  ],
+  "families": [
+   "",
+   "EXA_Track_Left",
+   "EXA_Track_Right",
+   "EXA_UpperStructure",
+   "Level Head - Upgrade",
+   "Section Head - Min",
+   "Section Tail - Upgrade"
+  ],
+  "flex_after_reopen": "Committed",
+  "path": "D:\\BIM TWIN RESEARCH\\PAPER_LLM_EXCLUSION_ZONES_AutCon2027\\04_scenes\\revit\\families\\ANSORI_Hydraulic_Crawler_Excavator.rfa"
+ }
+}

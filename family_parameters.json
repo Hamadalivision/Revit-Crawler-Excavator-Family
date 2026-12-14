@@ -1,0 +1,2424 @@
+[
+ {
+  "name": "Boom_Angle", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 38.0, 
+   "ANSORI 22t - 800 mm shoes": 38.0, 
+   "ANSORI 22t - 700 mm shoes": 38.0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Angle", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 80.0, 
+   "ANSORI 22t - 800 mm shoes": 80.0, 
+   "ANSORI 22t - 700 mm shoes": 80.0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Configuration_Preset", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0, 
+   "ANSORI 22t - 800 mm shoes": 0, 
+   "ANSORI 22t - 700 mm shoes": 0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Integer", 
+  "reporting": false
+ }, 
+ {
+  "name": "Default Elevation", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Angle", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 125.0, 
+   "ANSORI 22t - 800 mm shoes": 125.0, 
+   "ANSORI 22t - 700 mm shoes": 125.0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Roller_Count", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 9, 
+   "ANSORI 22t - 800 mm shoes": 9, 
+   "ANSORI 22t - 700 mm shoes": 9
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Integer", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Shoe_Count", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 49, 
+   "ANSORI 22t - 800 mm shoes": 49, 
+   "ANSORI 22t - 700 mm shoes": 49
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Integer", 
+  "reporting": false
+ }, 
+ {
+  "name": "Upper_Carriage_Rotation", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Constraints", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Angle0", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Angle180", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 180.0, 
+   "ANSORI 22t - 800 mm shoes": 180.0, 
+   "ANSORI 22t - 700 mm shoes": 180.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Angle360", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 360.0, 
+   "ANSORI 22t - 800 mm shoes": 360.0, 
+   "ANSORI 22t - 700 mm shoes": 360.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "ArmAbs", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -87.0, 
+   "ANSORI 22t - 800 mm shoes": -87.0, 
+   "ANSORI 22t - 700 mm shoes": -87.0
+  }, 
+  "group": "Data", 
+  "formula": "BoomAng - StickAng", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "BkAbs", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -167.0, 
+   "ANSORI 22t - 800 mm shoes": -167.0, 
+   "ANSORI 22t - 700 mm shoes": -167.0
+  }, 
+  "group": "Data", 
+  "formula": "ArmAbs - BucketAng", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "BoomAng", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 38.0, 
+   "ANSORI 22t - 800 mm shoes": 38.0, 
+   "ANSORI 22t - 700 mm shoes": 38.0
+  }, 
+  "group": "Data", 
+  "formula": "if(Configuration_Preset = 1, Preset1_Boom, if(Configuration_Preset = 2, Preset2_Boom, if(Configuration_Preset = 3, Preset3_Boom, if(Configuration_Preset = 4, Preset4_Boom, if(Configuration_Preset = 5, Preset5_Boom, if(Configuration_Preset = 6, Preset6_Boom, if(Configuration_Preset = 7, Preset7_Boom, if(Configuration_Preset = 8, Preset8_Boom, if(Configuration_Preset = 9, Preset9_Boom, if(Boom_Angle > Boom_Angle_Max, Boom_Angle_Max, if(Boom_Angle < Boom_Angle_Min, Boom_Angle_Min, Boom_Angle)))))))))))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "BoomCylL", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.8338000000000001, 
+   "ANSORI 22t - 800 mm shoes": 2.8338000000000001, 
+   "ANSORI 22t - 700 mm shoes": 2.8338000000000001
+  }, 
+  "group": "Data", 
+  "formula": "sqrt((KEbx - 1100 mm) * (KEbx - 1100 mm) + (KEbz - 1100 mm) * (KEbz - 1100 mm))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Angle_Max", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 58.0, 
+   "ANSORI 22t - 800 mm shoes": 58.0, 
+   "ANSORI 22t - 700 mm shoes": 58.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Angle_Min", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -35.0, 
+   "ANSORI 22t - 800 mm shoes": -35.0, 
+   "ANSORI 22t - 700 mm shoes": -35.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Cylinder_Extension", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.0338000000000001, 
+   "ANSORI 22t - 800 mm shoes": 1.0338000000000001, 
+   "ANSORI 22t - 700 mm shoes": 1.0338000000000001
+  }, 
+  "group": "Data", 
+  "formula": "BoomCylL - 1800 mm", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Position", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.2469999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.2469999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.2469999999999999
+  }, 
+  "group": "Data", 
+  "formula": "KTz", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "BucketAng", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 80.0, 
+   "ANSORI 22t - 800 mm shoes": 80.0, 
+   "ANSORI 22t - 700 mm shoes": 80.0
+  }, 
+  "group": "Data", 
+  "formula": "if(Configuration_Preset = 1, Preset1_Bucket, if(Configuration_Preset = 2, Preset2_Bucket, if(Configuration_Preset = 3, Preset3_Bucket, if(Configuration_Preset = 4, Preset4_Bucket, if(Configuration_Preset = 5, Preset5_Bucket, if(Configuration_Preset = 6, Preset6_Bucket, if(Configuration_Preset = 7, Preset7_Bucket, if(Configuration_Preset = 8, Preset8_Bucket, if(Configuration_Preset = 9, Preset9_Bucket, if(Bucket_Angle > Bucket_Angle_Max, Bucket_Angle_Max, if(Bucket_Angle < Bucket_Angle_Min, Bucket_Angle_Min, Bucket_Angle)))))))))))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "BucketCylL", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.9070999999999998, 
+   "ANSORI 22t - 800 mm shoes": 2.9070999999999998, 
+   "ANSORI 22t - 700 mm shoes": 2.9070999999999998
+  }, 
+  "group": "Data", 
+  "formula": "sqrt((KCx - KQbx) * (KCx - KQbx) + (KCz - KQbz) * (KCz - KQbz))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Angle_Max", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 88.0, 
+   "ANSORI 22t - 800 mm shoes": 88.0, 
+   "ANSORI 22t - 700 mm shoes": 88.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Angle_Min", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -20.0, 
+   "ANSORI 22t - 800 mm shoes": -20.0, 
+   "ANSORI 22t - 700 mm shoes": -20.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Cylinder_Extension", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.0071000000000001, 
+   "ANSORI 22t - 800 mm shoes": 1.0071000000000001, 
+   "ANSORI 22t - 700 mm shoes": 1.0071000000000001
+  }, 
+  "group": "Data", 
+  "formula": "BucketCylL - 1900 mm", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Position", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.0047999999999999, 
+   "ANSORI 22t - 800 mm shoes": 2.0047999999999999, 
+   "ANSORI 22t - 700 mm shoes": 2.0047999999999999
+  }, 
+  "group": "Data", 
+  "formula": "KTipz", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Tip_Radius", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 3.7658999999999998, 
+   "ANSORI 22t - 800 mm shoes": 3.7658999999999998, 
+   "ANSORI 22t - 700 mm shoes": 3.7658999999999998
+  }, 
+  "group": "Data", 
+  "formula": "KTipx", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_BoomLength", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.6799999999999997, 
+   "ANSORI 22t - 800 mm shoes": 5.6799999999999997, 
+   "ANSORI 22t - 700 mm shoes": 5.6799999999999997
+  }, 
+  "group": "Data", 
+  "formula": "Boom_Length", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_CabEyeHeight", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.6499999999999999, 
+   "ANSORI 22t - 800 mm shoes": 2.6499999999999999, 
+   "ANSORI 22t - 700 mm shoes": 2.6499999999999999
+  }, 
+  "group": "Data", 
+  "formula": "2650 mm", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_HasAntiDropDevice", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0, 
+   "ANSORI 22t - 800 mm shoes": 0, 
+   "ANSORI 22t - 700 mm shoes": 0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Yes/No", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MachineHeight", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 3.2100000000000000, 
+   "ANSORI 22t - 800 mm shoes": 3.2100000000000000, 
+   "ANSORI 22t - 700 mm shoes": 3.2100000000000000
+  }, 
+  "group": "Data", 
+  "formula": "3210 mm", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MachineLength", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 8.3687000000000005, 
+   "ANSORI 22t - 800 mm shoes": 8.3687000000000005, 
+   "ANSORI 22t - 700 mm shoes": 8.3687000000000005
+  }, 
+  "group": "Data", 
+  "formula": "Overall_Length", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MachineWidth", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.9900000000000002, 
+   "ANSORI 22t - 800 mm shoes": 3.1899999999999999, 
+   "ANSORI 22t - 700 mm shoes": 3.0899999999999999
+  }, 
+  "group": "Data", 
+  "formula": "Overall_Width", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MaxHeight", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 800 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 700 mm shoes": 6.1687000000000003
+  }, 
+  "group": "Data", 
+  "formula": "Overall_Height", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MaxReach", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 10.600000000000000, 
+   "ANSORI 22t - 800 mm shoes": 10.600000000000000, 
+   "ANSORI 22t - 700 mm shoes": 10.600000000000000
+  }, 
+  "group": "Data", 
+  "formula": "550 mm + Boom_Length + Stick_Length + Bucket_Depth", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_TailSwingRadius", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.8900000000000001, 
+   "ANSORI 22t - 800 mm shoes": 2.8900000000000001, 
+   "ANSORI 22t - 700 mm shoes": 2.8900000000000001
+  }, 
+  "group": "Data", 
+  "formula": "TailSwingRadius", 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_TurningRadius", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Front1", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.4786999999999999
+  }, 
+  "group": "Data", 
+  "formula": "if(KTipx > KBx + 300 mm, KTipx, KBx + 300 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Front2", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.4786999999999999
+  }, 
+  "group": "Data", 
+  "formula": "if(Front1 > KTx + 400 mm, Front1, KTx + 400 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Front3", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.4786999999999999
+  }, 
+  "group": "Data", 
+  "formula": "if(Front2 > Track_Length / 2, Front2, Track_Length / 2)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Front4", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.4786999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.4786999999999999
+  }, 
+  "group": "Data", 
+  "formula": "if(Front3 > UpperFrontX + 200 mm, Front3, UpperFrontX + 200 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KADd", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.85440000000000005, 
+   "ANSORI 22t - 800 mm shoes": 0.85440000000000005, 
+   "ANSORI 22t - 700 mm shoes": 0.85440000000000005
+  }, 
+  "group": "Data", 
+  "formula": "sqrt(KADx * KADx + KADz * KADz)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KADx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.010800000000000001, 
+   "ANSORI 22t - 800 mm shoes": 0.010800000000000001, 
+   "ANSORI 22t - 700 mm shoes": 0.010800000000000001
+  }, 
+  "group": "Data", 
+  "formula": "KDx - KAx", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KADz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -0.85429999999999995, 
+   "ANSORI 22t - 800 mm shoes": -0.85429999999999995, 
+   "ANSORI 22t - 700 mm shoes": -0.85429999999999995
+  }, 
+  "group": "Data", 
+  "formula": "KDz - KAz", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KAx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.3291000000000004, 
+   "ANSORI 22t - 800 mm shoes": 5.3291000000000004, 
+   "ANSORI 22t - 700 mm shoes": 5.3291000000000004
+  }, 
+  "group": "Data", 
+  "formula": "KTx + (Stick_Length - 370 mm) * cos(ArmAbs) - 170 mm * sin(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KAz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.7092999999999998, 
+   "ANSORI 22t - 800 mm shoes": 2.7092999999999998, 
+   "ANSORI 22t - 700 mm shoes": 2.7092999999999998
+  }, 
+  "group": "Data", 
+  "formula": "KTz + (Stick_Length - 370 mm) * sin(ArmAbs) + 170 mm * cos(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KBx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.1787000000000001, 
+   "ANSORI 22t - 800 mm shoes": 5.1787000000000001, 
+   "ANSORI 22t - 700 mm shoes": 5.1787000000000001
+  }, 
+  "group": "Data", 
+  "formula": "KTx + Stick_Length * cos(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KBz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.3310000000000000, 
+   "ANSORI 22t - 800 mm shoes": 2.3310000000000000, 
+   "ANSORI 22t - 700 mm shoes": 2.3310000000000000
+  }, 
+  "group": "Data", 
+  "formula": "KTz + Stick_Length * sin(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KCa", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.38009999999999999, 
+   "ANSORI 22t - 800 mm shoes": 0.38009999999999999, 
+   "ANSORI 22t - 700 mm shoes": 0.38009999999999999
+  }, 
+  "group": "Data", 
+  "formula": "(640 mm * 640 mm - 700 mm * 700 mm + KADd * KADd) / (2 * KADd)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KCh", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.51490000000000002, 
+   "ANSORI 22t - 800 mm shoes": 0.51490000000000002, 
+   "ANSORI 22t - 700 mm shoes": 0.51490000000000002
+  }, 
+  "group": "Data", 
+  "formula": "sqrt(abs(640 mm * 640 mm - KCa * KCa))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KCx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.8487999999999998, 
+   "ANSORI 22t - 800 mm shoes": 5.8487999999999998, 
+   "ANSORI 22t - 700 mm shoes": 5.8487999999999998
+  }, 
+  "group": "Data", 
+  "formula": "KAx + KCa * KADx / KADd - KCh * KADz / KADd", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KCz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.3357000000000001, 
+   "ANSORI 22t - 800 mm shoes": 2.3357000000000001, 
+   "ANSORI 22t - 700 mm shoes": 2.3357000000000001
+  }, 
+  "group": "Data", 
+  "formula": "KAz + KCa * KADz / KADd + KCh * KADx / KADd", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KDx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.3399000000000001, 
+   "ANSORI 22t - 800 mm shoes": 5.3399000000000001, 
+   "ANSORI 22t - 700 mm shoes": 5.3399000000000001
+  }, 
+  "group": "Data", 
+  "formula": "KBx - 50 mm * cos(BkAbs) - 500 mm * sin(BkAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KDz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.8550000000000000, 
+   "ANSORI 22t - 800 mm shoes": 1.8550000000000000, 
+   "ANSORI 22t - 700 mm shoes": 1.8550000000000000
+  }, 
+  "group": "Data", 
+  "formula": "KBz - 50 mm * sin(BkAbs) + 500 mm * cos(BkAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KEbx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.3833000000000002, 
+   "ANSORI 22t - 800 mm shoes": 2.3833000000000002, 
+   "ANSORI 22t - 700 mm shoes": 2.3833000000000002
+  }, 
+  "group": "Data", 
+  "formula": "550 mm + 2600 mm * cos(BoomAng) - 350 mm * sin(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KEbz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 3.6265000000000001, 
+   "ANSORI 22t - 800 mm shoes": 3.6265000000000001, 
+   "ANSORI 22t - 700 mm shoes": 3.6265000000000001
+  }, 
+  "group": "Data", 
+  "formula": "1750 mm + 2600 mm * sin(BoomAng) + 350 mm * cos(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KQbx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.4978999999999996, 
+   "ANSORI 22t - 800 mm shoes": 5.4978999999999996, 
+   "ANSORI 22t - 700 mm shoes": 5.4978999999999996
+  }, 
+  "group": "Data", 
+  "formula": "KTx + 50 mm * cos(ArmAbs) - 470 mm * sin(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KQbz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.2215999999999996, 
+   "ANSORI 22t - 800 mm shoes": 5.2215999999999996, 
+   "ANSORI 22t - 700 mm shoes": 5.2215999999999996
+  }, 
+  "group": "Data", 
+  "formula": "KTz + 50 mm * sin(ArmAbs) + 470 mm * cos(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KSbx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.5264000000000000, 
+   "ANSORI 22t - 800 mm shoes": 1.5264000000000000, 
+   "ANSORI 22t - 700 mm shoes": 1.5264000000000000
+  }, 
+  "group": "Data", 
+  "formula": "550 mm + 2450 mm * cos(BoomAng) - 1550 mm * sin(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KSbz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 4.4798, 
+   "ANSORI 22t - 800 mm shoes": 4.4798, 
+   "ANSORI 22t - 700 mm shoes": 4.4798
+  }, 
+  "group": "Data", 
+  "formula": "1750 mm + 2450 mm * sin(BoomAng) + 1550 mm * cos(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KStx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 4.8505000000000003, 
+   "ANSORI 22t - 800 mm shoes": 4.8505000000000003, 
+   "ANSORI 22t - 700 mm shoes": 4.8505000000000003
+  }, 
+  "group": "Data", 
+  "formula": "KTx - 680 mm * cos(ArmAbs) + 140 mm * sin(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KStz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.9187000000000003, 
+   "ANSORI 22t - 800 mm shoes": 5.9187000000000003, 
+   "ANSORI 22t - 700 mm shoes": 5.9187000000000003
+  }, 
+  "group": "Data", 
+  "formula": "KTz - 680 mm * sin(ArmAbs) - 140 mm * cos(ArmAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KTipx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 3.7658999999999998, 
+   "ANSORI 22t - 800 mm shoes": 3.7658999999999998, 
+   "ANSORI 22t - 700 mm shoes": 3.7658999999999998
+  }, 
+  "group": "Data", 
+  "formula": "KBx + Bucket_Depth * cos(BkAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KTipz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.0047999999999999, 
+   "ANSORI 22t - 800 mm shoes": 2.0047999999999999, 
+   "ANSORI 22t - 700 mm shoes": 2.0047999999999999
+  }, 
+  "group": "Data", 
+  "formula": "KBz + Bucket_Depth * sin(BkAbs)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KTx", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.0259000000000000, 
+   "ANSORI 22t - 800 mm shoes": 5.0259000000000000, 
+   "ANSORI 22t - 700 mm shoes": 5.0259000000000000
+  }, 
+  "group": "Data", 
+  "formula": "550 mm + Boom_Length * cos(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KTz", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.2469999999999999, 
+   "ANSORI 22t - 800 mm shoes": 5.2469999999999999, 
+   "ANSORI 22t - 700 mm shoes": 5.2469999999999999
+  }, 
+  "group": "Data", 
+  "formula": "1750 mm + Boom_Length * sin(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "KneeTopZ", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 4.6136999999999997, 
+   "ANSORI 22t - 800 mm shoes": 4.6136999999999997, 
+   "ANSORI 22t - 700 mm shoes": 4.6136999999999997
+  }, 
+  "group": "Data", 
+  "formula": "1750 mm + 2450 mm * sin(BoomAng) + 1720 mm * cos(BoomAng)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Overall_Height", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 800 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 700 mm shoes": 6.1687000000000003
+  }, 
+  "group": "Data", 
+  "formula": "if(Top2 > 3210 mm, Top2, 3210 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Overall_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 8.3687000000000005, 
+   "ANSORI 22t - 800 mm shoes": 8.3687000000000005, 
+   "ANSORI 22t - 700 mm shoes": 8.3687000000000005
+  }, 
+  "group": "Data", 
+  "formula": "Front4 + if(TailSwingRadius > Track_Length / 2, TailSwingRadius, Track_Length / 2)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Overall_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.9900000000000002, 
+   "ANSORI 22t - 800 mm shoes": 3.1899999999999999, 
+   "ANSORI 22t - 700 mm shoes": 3.0899999999999999
+  }, 
+  "group": "Data", 
+  "formula": "if(Track_Gauge + Track_Shoe_Width > Upper_Chassis_Width, Track_Gauge + Track_Shoe_Width, Upper_Chassis_Width)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset1_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 15.0, 
+   "ANSORI 22t - 800 mm shoes": 15.0, 
+   "ANSORI 22t - 700 mm shoes": 15.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset1_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 80.0, 
+   "ANSORI 22t - 800 mm shoes": 80.0, 
+   "ANSORI 22t - 700 mm shoes": 80.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset1_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 145.0, 
+   "ANSORI 22t - 800 mm shoes": 145.0, 
+   "ANSORI 22t - 700 mm shoes": 145.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset2_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 58.0, 
+   "ANSORI 22t - 800 mm shoes": 58.0, 
+   "ANSORI 22t - 700 mm shoes": 58.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset2_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 60.0, 
+   "ANSORI 22t - 800 mm shoes": 60.0, 
+   "ANSORI 22t - 700 mm shoes": 60.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset2_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 90.0, 
+   "ANSORI 22t - 800 mm shoes": 90.0, 
+   "ANSORI 22t - 700 mm shoes": 90.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset3_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -35.0, 
+   "ANSORI 22t - 800 mm shoes": -35.0, 
+   "ANSORI 22t - 700 mm shoes": -35.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset3_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 60.0, 
+   "ANSORI 22t - 800 mm shoes": 60.0, 
+   "ANSORI 22t - 700 mm shoes": 60.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset3_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 100.0, 
+   "ANSORI 22t - 800 mm shoes": 100.0, 
+   "ANSORI 22t - 700 mm shoes": 100.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset4_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 20.0, 
+   "ANSORI 22t - 800 mm shoes": 20.0, 
+   "ANSORI 22t - 700 mm shoes": 20.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset4_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset4_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 60.0, 
+   "ANSORI 22t - 800 mm shoes": 60.0, 
+   "ANSORI 22t - 700 mm shoes": 60.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset5_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 38.0, 
+   "ANSORI 22t - 800 mm shoes": 38.0, 
+   "ANSORI 22t - 700 mm shoes": 38.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset5_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 60.0, 
+   "ANSORI 22t - 800 mm shoes": 60.0, 
+   "ANSORI 22t - 700 mm shoes": 60.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset5_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 145.0, 
+   "ANSORI 22t - 800 mm shoes": 145.0, 
+   "ANSORI 22t - 700 mm shoes": 145.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset6_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 45.0, 
+   "ANSORI 22t - 800 mm shoes": 45.0, 
+   "ANSORI 22t - 700 mm shoes": 45.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset6_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": -20.0, 
+   "ANSORI 22t - 800 mm shoes": -20.0, 
+   "ANSORI 22t - 700 mm shoes": -20.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset6_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 90.0, 
+   "ANSORI 22t - 800 mm shoes": 90.0, 
+   "ANSORI 22t - 700 mm shoes": 90.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset7_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 38.0, 
+   "ANSORI 22t - 800 mm shoes": 38.0, 
+   "ANSORI 22t - 700 mm shoes": 38.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset7_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 88.0, 
+   "ANSORI 22t - 800 mm shoes": 88.0, 
+   "ANSORI 22t - 700 mm shoes": 88.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset7_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 125.0, 
+   "ANSORI 22t - 800 mm shoes": 125.0, 
+   "ANSORI 22t - 700 mm shoes": 125.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset8_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 10.0, 
+   "ANSORI 22t - 800 mm shoes": 10.0, 
+   "ANSORI 22t - 700 mm shoes": 10.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset8_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 40.0, 
+   "ANSORI 22t - 800 mm shoes": 40.0, 
+   "ANSORI 22t - 700 mm shoes": 40.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset8_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 90.0, 
+   "ANSORI 22t - 800 mm shoes": 90.0, 
+   "ANSORI 22t - 700 mm shoes": 90.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset9_Boom", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 10.0, 
+   "ANSORI 22t - 800 mm shoes": 10.0, 
+   "ANSORI 22t - 700 mm shoes": 10.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset9_Bucket", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 40.0, 
+   "ANSORI 22t - 800 mm shoes": 40.0, 
+   "ANSORI 22t - 700 mm shoes": 40.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset9_Rotation", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 90.0, 
+   "ANSORI 22t - 800 mm shoes": 90.0, 
+   "ANSORI 22t - 700 mm shoes": 90.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Preset9_Stick", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 90.0, 
+   "ANSORI 22t - 800 mm shoes": 90.0, 
+   "ANSORI 22t - 700 mm shoes": 90.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "SlewDim", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Data", 
+  "formula": "if(SlewEff > Angle180, SlewEff - Angle360, if(SlewEff < Angle0 - Angle180, SlewEff + Angle360, SlewEff))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "SlewEff", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.0, 
+   "ANSORI 22t - 800 mm shoes": 0.0, 
+   "ANSORI 22t - 700 mm shoes": 0.0
+  }, 
+  "group": "Data", 
+  "formula": "if(Configuration_Preset = 9, Preset9_Rotation, Upper_Carriage_Rotation)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "StickAng", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 125.0, 
+   "ANSORI 22t - 800 mm shoes": 125.0, 
+   "ANSORI 22t - 700 mm shoes": 125.0
+  }, 
+  "group": "Data", 
+  "formula": "if(Configuration_Preset = 1, Preset1_Stick, if(Configuration_Preset = 2, Preset2_Stick, if(Configuration_Preset = 3, Preset3_Stick, if(Configuration_Preset = 4, Preset4_Stick, if(Configuration_Preset = 5, Preset5_Stick, if(Configuration_Preset = 6, Preset6_Stick, if(Configuration_Preset = 7, Preset7_Stick, if(Configuration_Preset = 8, Preset8_Stick, if(Configuration_Preset = 9, Preset9_Stick, if(Stick_Angle > Stick_Angle_Max, Stick_Angle_Max, if(Stick_Angle < Stick_Angle_Min, Stick_Angle_Min, Stick_Angle)))))))))))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "StickCylL", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 3.6221999999999999, 
+   "ANSORI 22t - 800 mm shoes": 3.6221999999999999, 
+   "ANSORI 22t - 700 mm shoes": 3.6221999999999999
+  }, 
+  "group": "Data", 
+  "formula": "sqrt((KStx - KSbx) * (KStx - KSbx) + (KStz - KSbz) * (KStz - KSbz))", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Angle_Max", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 145.0, 
+   "ANSORI 22t - 800 mm shoes": 145.0, 
+   "ANSORI 22t - 700 mm shoes": 145.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Angle_Min", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 60.0, 
+   "ANSORI 22t - 800 mm shoes": 60.0, 
+   "ANSORI 22t - 700 mm shoes": 60.0
+  }, 
+  "group": "Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Angle", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Cylinder_Extension", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.1222000000000001, 
+   "ANSORI 22t - 800 mm shoes": 1.1222000000000001, 
+   "ANSORI 22t - 700 mm shoes": 1.1222000000000001
+  }, 
+  "group": "Data", 
+  "formula": "StickCylL - 2500 mm", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Position", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.3310000000000000, 
+   "ANSORI 22t - 800 mm shoes": 2.3310000000000000, 
+   "ANSORI 22t - 700 mm shoes": 2.3310000000000000
+  }, 
+  "group": "Data", 
+  "formula": "KBz", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Top1", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.6970000000000001, 
+   "ANSORI 22t - 800 mm shoes": 5.6970000000000001, 
+   "ANSORI 22t - 700 mm shoes": 5.6970000000000001
+  }, 
+  "group": "Data", 
+  "formula": "if(KneeTopZ > KTz + 450 mm, KneeTopZ, KTz + 450 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Top2", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 800 mm shoes": 6.1687000000000003, 
+   "ANSORI 22t - 700 mm shoes": 6.1687000000000003
+  }, 
+  "group": "Data", 
+  "formula": "if(Top1 > KStz + 250 mm, Top1, KStz + 250 mm)", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "TrackFrameInner", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.97499999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.97499999999999998, 
+   "ANSORI 22t - 700 mm shoes": 0.97499999999999998
+  }, 
+  "group": "Data", 
+  "formula": "TrackHalfGauge - 220 mm", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "TrackHalfGauge", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.1950000000000001, 
+   "ANSORI 22t - 800 mm shoes": 1.1950000000000001, 
+   "ANSORI 22t - 700 mm shoes": 1.1950000000000001
+  }, 
+  "group": "Data", 
+  "formula": "Track_Gauge / 2", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.59999999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.80000000000000004, 
+   "ANSORI 22t - 700 mm shoes": 0.69999999999999996
+  }, 
+  "group": "Data", 
+  "formula": "Track_Shoe_Width", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "UpperFrontX", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.6000000000000001, 
+   "ANSORI 22t - 800 mm shoes": 1.6000000000000001, 
+   "ANSORI 22t - 700 mm shoes": 1.6000000000000001
+  }, 
+  "group": "Data", 
+  "formula": "Upper_Chassis_Length - TailSwingRadius", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 5.6799999999999997, 
+   "ANSORI 22t - 800 mm shoes": 5.6799999999999997, 
+   "ANSORI 22t - 700 mm shoes": 5.6799999999999997
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Boom_Section_Thickness", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.56000000000000005, 
+   "ANSORI 22t - 800 mm shoes": 0.56000000000000005, 
+   "ANSORI 22t - 700 mm shoes": 0.56000000000000005
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Depth", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.4500000000000000, 
+   "ANSORI 22t - 800 mm shoes": 1.4500000000000000, 
+   "ANSORI 22t - 700 mm shoes": 1.4500000000000000
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Bucket_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.1899999999999999, 
+   "ANSORI 22t - 800 mm shoes": 1.1899999999999999, 
+   "ANSORI 22t - 700 mm shoes": 1.1899999999999999
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Cabin_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 1.75, 
+   "ANSORI 22t - 800 mm shoes": 1.75, 
+   "ANSORI 22t - 700 mm shoes": 1.75
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Cabin_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.97999999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.97999999999999998, 
+   "ANSORI 22t - 700 mm shoes": 0.97999999999999998
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Counterweight_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.84999999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.84999999999999998, 
+   "ANSORI 22t - 700 mm shoes": 0.84999999999999998
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MaxReach_Inner", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 10.300000000000001, 
+   "ANSORI 22t - 800 mm shoes": 10.300000000000001, 
+   "ANSORI 22t - 700 mm shoes": 10.300000000000001
+  }, 
+  "group": "Dimensions", 
+  "formula": "EZ_MaxReach - 300 mm", 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Ground_Clearance", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.47999999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.47999999999999998, 
+   "ANSORI 22t - 700 mm shoes": 0.47999999999999998
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Hydraulic_Rod_Diameter", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.089999999999999997, 
+   "ANSORI 22t - 800 mm shoes": 0.089999999999999997, 
+   "ANSORI 22t - 700 mm shoes": 0.089999999999999997
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Stick_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.9199999999999999, 
+   "ANSORI 22t - 800 mm shoes": 2.9199999999999999, 
+   "ANSORI 22t - 700 mm shoes": 2.9199999999999999
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "TailSwingRadius", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.8900000000000001, 
+   "ANSORI 22t - 800 mm shoes": 2.8900000000000001, 
+   "ANSORI 22t - 700 mm shoes": 2.8900000000000001
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Gauge", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.3900000000000001, 
+   "ANSORI 22t - 800 mm shoes": 2.3900000000000001, 
+   "ANSORI 22t - 700 mm shoes": 2.3900000000000001
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 4.4039999999999999, 
+   "ANSORI 22t - 800 mm shoes": 4.4039999999999999, 
+   "ANSORI 22t - 700 mm shoes": 4.4039999999999999
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Track_Shoe_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 0.59999999999999998, 
+   "ANSORI 22t - 800 mm shoes": 0.80000000000000004, 
+   "ANSORI 22t - 700 mm shoes": 0.69999999999999996
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Upper_Chassis_Length", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 4.4900000000000002, 
+   "ANSORI 22t - 800 mm shoes": 4.4900000000000002, 
+   "ANSORI 22t - 700 mm shoes": 4.4900000000000002
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "Upper_Chassis_Width", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": 2.7400000000000002, 
+   "ANSORI 22t - 800 mm shoes": 2.7400000000000002, 
+   "ANSORI 22t - 700 mm shoes": 2.7400000000000002
+  }, 
+  "group": "Dimensions", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Length", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_AssignedTo", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "", 
+   "ANSORI 22t - 800 mm shoes": "", 
+   "ANSORI 22t - 700 mm shoes": ""
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_Class", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "equipment", 
+   "ANSORI 22t - 800 mm shoes": "equipment", 
+   "ANSORI 22t - 700 mm shoes": "equipment"
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_EquipmentType", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "excavator", 
+   "ANSORI 22t - 800 mm shoes": "excavator", 
+   "ANSORI 22t - 700 mm shoes": "excavator"
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_ID", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "", 
+   "ANSORI 22t - 800 mm shoes": "", 
+   "ANSORI 22t - 700 mm shoes": ""
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_MakeModel", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "ANSORI hydraulic crawler excavator, 22 t class, 5.68 m mono boom, 2.92 m arm, 600 mm shoes", 
+   "ANSORI 22t - 800 mm shoes": "ANSORI hydraulic crawler excavator, 22 t class, 5.68 m mono boom, 2.92 m arm, 600 mm shoes", 
+   "ANSORI 22t - 700 mm shoes": "ANSORI hydraulic crawler excavator, 22 t class, 5.68 m mono boom, 2.92 m arm, 600 mm shoes"
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_Role", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "", 
+   "ANSORI 22t - 800 mm shoes": "", 
+   "ANSORI 22t - 700 mm shoes": ""
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "EZ_SourceRef", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "", 
+   "ANSORI 22t - 800 mm shoes": "", 
+   "ANSORI 22t - 700 mm shoes": ""
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": true, 
+  "shared": true, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Type Image", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Image", 
+  "reporting": false
+ }, 
+ {
+  "name": "Keynote", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Model", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Manufacturer", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Type Comments", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "URL", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "URL", 
+  "reporting": false
+ }, 
+ {
+  "name": "Description", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Assembly Code", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Cost", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "Identity Data", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Currency", 
+  "reporting": false
+ }, 
+ {
+  "name": "Type IFC Predefined Type", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "IFC Parameters", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "Export Type to IFC As", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": null, 
+   "ANSORI 22t - 800 mm shoes": null, 
+   "ANSORI 22t - 700 mm shoes": null
+  }, 
+  "group": "IFC Parameters", 
+  "formula": null, 
+  "instance": false, 
+  "shared": false, 
+  "spec": "Text", 
+  "reporting": false
+ }, 
+ {
+  "name": "AmberMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Light_Amber", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Light_Amber", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Light_Amber"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "AntislipMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Antislip", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Antislip", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Antislip"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "BodyMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Ansori_Yellow", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Ansori_Yellow", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Ansori_Yellow"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "BoomStickMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Ansori_Yellow", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Ansori_Yellow", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Ansori_Yellow"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "BrandMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Brand_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Brand_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Brand_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "BucketMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Bucket_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Bucket_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Bucket_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "CabFrameMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "CarBodyMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_CarBody_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_CarBody_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_CarBody_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "CounterweightBandMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Counterweight_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Counterweight_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Counterweight_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "CounterweightMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Counterweight_Yellow", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Counterweight_Yellow", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Counterweight_Yellow"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "CylinderMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Cylinder_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Cylinder_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Cylinder_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "FrameMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "GlassMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Glass_Tinted", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Glass_Tinted", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Glass_Tinted"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "GrilleMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Grille", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Grille", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Grille"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "GuardMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Charcoal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Charcoal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "HandrailMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Handrail_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Handrail_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Handrail_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "HoseMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Hose_Rubber", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Hose_Rubber", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Hose_Rubber"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "LightMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Light_Lens", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Light_Lens", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Light_Lens"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "MirrorMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Mirror", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Mirror", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Mirror"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "PinMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Pin_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Pin_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Pin_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "RodMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Chrome", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Chrome", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Chrome"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "RollerMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Track_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "SealMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Rubber_Seal", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Rubber_Seal", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Rubber_Seal"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "SeatMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Seat_Fabric", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Seat_Fabric", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Seat_Fabric"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "ToothMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Wear_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Wear_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Wear_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "TrackFrameMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Track_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }, 
+ {
+  "name": "TrackSteelMaterial", 
+  "values": {
+   "ANSORI 22t - 600 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 800 mm shoes": "EXA_Track_Steel", 
+   "ANSORI 22t - 700 mm shoes": "EXA_Track_Steel"
+  }, 
+  "group": "Materials and Finishes", 
+  "formula": null, 
+  "instance": true, 
+  "shared": false, 
+  "spec": "Material", 
+  "reporting": false
+ }
+]

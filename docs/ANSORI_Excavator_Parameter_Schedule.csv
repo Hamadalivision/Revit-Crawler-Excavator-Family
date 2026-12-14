@@ -1,0 +1,39 @@
+Parameter,Role,Unit,Default (600/800/700 mm types),Meaning,Geometric effect,Revit formula
+Overall_Length,reported,m,8.3687,"Front-most point (bucket, stick end, boom tip, tracks or upper front) to the counterweight / track rear",Read-out of the posed geometry,"Front4 + if(TailSwingRadius > Track_Length / 2, TailSwingRadius, Track_Length / 2)"
+Overall_Width,reported,m,2.99 / 3.19 / 3.09,"max(Track_Gauge + Track_Shoe_Width, Upper_Chassis_Width)",Read-out; changes with the shoe type,"if(Track_Gauge + Track_Shoe_Width > Upper_Chassis_Width, Track_Gauge + Track_Shoe_Width, Upper_Chassis_Width)"
+Overall_Height,reported,m,6.1687,"Highest of boom knee top, boom tip, stick tail and cab/guardrail (3.21 m)","Read-out; approximation, see validation report","if(Top2 > 3210 mm, Top2, 3210 mm)"
+Upper_Chassis_Length,driving,m,4.49,Counterweight rear (tail swing radius) to the upper front,"Moves the front deck, tool box, step and work light",
+Upper_Chassis_Width,driving,m,2.74,Width of the upper structure,"Moves both side faces of the deck, engine house and counterweight",
+Track_Length,driving,m,4.404,Overall crawler length,Moves sprocket and idler ends; re-spaces rollers and shoes,
+Track_Width,reported,m,0.6 / 0.8 / 0.7,= Track_Shoe_Width (crawler belt width),Read-out,Track_Shoe_Width
+Track_Gauge,driving,m,2.39,Centre-to-centre distance of the crawlers,Moves both track instances and the car body legs,
+Ground_Clearance,driving,m,0.48,Car body underside above ground,Moves the car body bottom face,
+Boom_Length,driving,m,5.68,Boom foot pin to boom tip pin,Stretches the boom front leg; moves the whole front attachment,
+Boom_Angle,driving,deg,38.0,Boom pin line above horizontal (manual mode; clamped to Boom_Angle_Min..Max),Rotates boom; cylinders and attachment follow,
+Boom_Position,reported,m,5.247,Height of the boom tip pin above ground,Read-out,KTz
+Stick_Length,driving,m,2.92,Stick (arm) boom pin to bucket pin,Stretches the stick; moves bucket and linkage,
+Stick_Angle,driving,deg,125.0,Angle from the boom line down to the stick line (clamped to Stick_Angle_Min..Max),Rotates the stick,
+Stick_Position,reported,m,2.331,Height of the bucket pin above ground,Read-out,KBz
+Bucket_Width,driving,m,1.19,Bucket width without side cutters,"Moves side plates, teeth spacing, wear strips",
+Bucket_Depth,driving,m,1.45,Bucket pin to tooth tip,"Moves the lip, teeth and back plate end",
+Bucket_Angle,driving,deg,80.0,Bucket curl from the stick line (clamped to Bucket_Angle_Min..Max),"Rotates the bucket; H-link, side links and cylinder close the four-bar",
+Bucket_Position,reported,m,2.0048,Height of the tooth tip above ground (negative = below grade),Read-out,KTipz
+Boom_Cylinder_Extension,reported,m,1.0338,Rod extension = pin-to-pin length - closed length 1.80 m,Read-out; the cylinder geometry stretches with it,BoomCylL - 1800 mm
+Stick_Cylinder_Extension,reported,m,1.1222,Pin-to-pin length - closed length 2.50 m,Read-out; the cylinder geometry stretches with it,StickCylL - 2500 mm
+Bucket_Cylinder_Extension,reported,m,1.0071,Pin-to-pin length - closed length 1.90 m,Read-out; the cylinder geometry stretches with it,BucketCylL - 1900 mm
+Upper_Carriage_Rotation,driving,deg,0.0,Slew angle of the upper structure (preset 9 overrides it),Rotates the upper and attachment about the slew centre,
+Cabin_Width,driving,m,0.98,Cab width,"Moves the cab side walls, door and glass",
+Cabin_Length,driving,m,1.75,Cab length,Moves the cab rear wall,
+Counterweight_Length,driving,m,0.85,Counterweight depth (front face to tail),Moves the counterweight front face,
+Track_Shoe_Width,driving (type),m,0.6 / 0.8 / 0.7,Shoe width; drives the 3 types (600 / 700 / 800 mm),Widens every shoe and the crawler belt,
+Track_Shoe_Count,driving,integer,49,Shoes per crawler (visible count = this value),Shows/hides shoes and re-pitches the upper and lower runs,
+Track_Roller_Count,driving,integer,9,Bottom rollers per crawler (up to 11),Shows/hides rollers and re-spaces them,
+Boom_Section_Thickness,driving,m,0.56,Boom box width,"Moves both boom side plates, flanges and the ANSORI text planes",
+Hydraulic_Rod_Diameter,driving,m,0.09,Piston rod diameter (all 4 cylinders),"Changes rod, barrel and cap radii",
+Configuration_Preset,driving,integer,0,0 = manual angles; 1-9 = presets (table below),Selects the effective angles,
+TailSwingRadius,driving,m,2.89,"Counterweight tail swing radius, 2.89 m (reference machine; 2.85 m on the narrow version)",Moves the counterweight arc,
+Boom_Angle_Min / _Max,limit,deg,,-35 / 58,Clamp for Boom_Angle,
+Stick_Angle_Min / _Max,limit,deg,,60 / 145,Clamp for Stick_Angle,
+Bucket_Angle_Min / _Max,limit,deg,,-20 / 88,Clamp for Bucket_Angle,
+Bucket_Tip_Radius,reported,m,3.7659,Horizontal distance slew centre to tooth tip,Read-out,KTipx
+EZ_MaxReach,reported,m,10.6,Conservative bound 0.55 + Boom + Stick + Bucket (10.6 m); the kinematic maximum is 10.47 m,"Used by the site exclusion-zone tooling, not geometry",550 mm + Boom_Length + Stick_Length + Bucket_Depth
